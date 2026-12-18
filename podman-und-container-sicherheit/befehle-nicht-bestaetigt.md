@@ -13,3 +13,7 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | `podman generate kube`, `podman kube play`, `podman kube down`; `compose.yaml`, `beispiel_compose.txt` | Kube: L; Compose: nicht ausgeführt | `podman-compose` auf `pod01` installieren und testen |
 | 07 | `--cap-drop`, `--read-only`, `--security-opt no-new-privileges|seccomp=unconfined`, `--user`, `policy.json` | L (Container); SELinux/AppArmor, Signaturen, Scans: nicht ausgeführt | Signaturprüfung und Scan auf `pod01` testen |
 | 08 | `--memory`, `--pids-limit`, `--tmpfs`, `podman inspect` | L (cgroup v1) | auf `pod01` mit cgroup v2 wiederholen |
+
+**Nachtrag 18.12.2026:** Alle acht Skripte der Reihe (`run_all.sh`) wurden im Cloud-Container (Ubuntu 24.04, Podman 4.9.3, Buildah 1.33.7, Skopeo 1.13.3, Python 3.13) erneut ausgeführt. Die Ausgaben stimmten mit `beispiele/` überein; abweichend war in Modul 3 ein Eintrag der Netzwerkliste (`podman-default-kube-network`, Rest eines früheren Laufs von Modul 6) und in Modul 2 im Gesamtlauf ein gestörter Abschnitt 4 (ein parallel laufender `sleep`-Prozess); der Einzellauf von Modul 2 stimmte.
+
+Nicht ausgeführt: Hyper-V-VM, Registries, Signaturen, SELinux/AppArmor, Schwachstellenscanner, systemd mit Quadlet (nur Probelauf des Generators), Compose, CPU-Limits, Rootless-Netzwerk.
