@@ -13,3 +13,5 @@ Prüfliste für den ersten Durchlauf in den Hyper-V-VMs: Befund und Datum eintra
 | 06 | `--memory`, `--pids-limit`, `--cpus`, Log-Rotation, `--read-only`, `--cap-drop`, `no-new-privileges` | echt; **Rootless, Scanner, AppArmor/SELinux nicht ausgeführt** | Rootless-Docker und einen Image-Scanner im Labor ausprobieren |
 | 07 | `podman` 4.9.3 (Image per `save/load`), Abfragen der installierten Werkzeuge | echt; **Docker Desktop nicht ausgeführt**; Lizenzstand nur aus einer Seitenzusammenfassung | Originalbedingungen lesen; Docker Desktop (Windows) nicht geprüft |
 | 08 | `docker system df`, `prune`, Volume-Sicherung mit `tar`, Neustartrichtlinie | echt | Sicherung auf einen zweiten Rechner und Zeitplan im Labor prüfen |
+
+**Nachtrag 18.12.2026:** Im Container erneut ausgeführt: Module 01 bis 06 und 08. Nicht ausgeführt: Podman (Modul 07; Ausgabe vom früheren Lauf), Docker Desktop, Rootless-Docker, Image-Scanner, AppArmor/SELinux-Profile, Docker Hub, `docker login` und TLS der Registry (Modul 03), Sicherung auf einen anderen Rechner (Modul 08).

@@ -23,6 +23,12 @@ Eine Ubuntu-Server-VM `dock01` mit Docker Engine unter **Hyper-V** (Lehrplan) am
 
 Summe 75 Stunden.
 
+## Weitere Dateien
+
+- [werkzeuge-einrichten.md](werkzeuge-einrichten.md): Docker, Compose und das Basis-Image.
+- [befehle-nicht-bestaetigt.md](befehle-nicht-bestaetigt.md) und [lehrplan-korrekturen.md](lehrplan-korrekturen.md).
+- Seit dem 18.12.2026 hat jedes Modul „Hintergrund“ und „Schritt für Schritt“.
+
 ## Aufbau eines Moduls
 
 Ordner `NN-kurzname/` mit `README.md`, der Übung `NN.1-….md` (Lernziele, Voraussetzungen, Grundbegriffe, Aufgaben, Hinweise, Kontrollfragen, einklappbare Musterlösung, Erweiterungen, Quellen), den Skripten und Beispieldaten des Moduls und einem Ordner `beispiele/` mit den echten Ausgaben der Läufe. Die Skripte der Module liegen im jeweiligen Modulordner und binden `../lab.sh` ein. Benötigt: Docker Engine mit Compose-Plugin, `busybox-static`, `curl`; für Modul 7 zusätzlich `podman`. Die Skripte entfernen am Ende alle Ressourcen mit dem Label `p25`.
